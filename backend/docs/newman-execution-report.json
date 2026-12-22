@@ -1,0 +1,705 @@
+{
+  "executedAt": "2026-12-22T06:05:27.389Z",
+  "baseUrl": "http://127.0.0.1:58980",
+  "engines": {
+    "sqlite": "LIVE (node:sqlite :memory:)",
+    "mongodbMongoose": "LIVE (mongodb://127.0.0.1:27017/five_guys_newman_28948)",
+    "mongodbNativeDriver": "LIVE (mongodb://127.0.0.1:27017/five_guys_newman_28948)",
+    "fileHandlingAndMulter": "LIVE (temp upload dir)",
+    "nodeStreams": "LIVE (Readable/Transform/Duplex/Writable)",
+    "mysqlRoutes": "IN-MEMORY DAL SHIM (MySQL80 not installed on host)"
+  },
+  "stats": {
+    "requestsTotal": 114,
+    "requestsFailed": 0,
+    "assertionsTotal": 117,
+    "assertionsFailed": 0
+  },
+  "failures": [],
+  "executions": [
+    {
+      "name": "GET /status",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 259
+    },
+    {
+      "name": "POST /api/auth/register (Customer)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 496
+    },
+    {
+      "name": "POST /api/auth/login (Admin)",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 377
+    },
+    {
+      "name": "POST /api/auth/login (Waiter PIN)",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 132
+    },
+    {
+      "name": "POST /api/auth/login (Kitchen PIN)",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 134
+    },
+    {
+      "name": "POST /api/auth/login (Customer)",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 149
+    },
+    {
+      "name": "GET /api/auth/me",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "PUT /api/auth/change-password (Customer)",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 251
+    },
+    {
+      "name": "POST /api/auth/logout (Revoke logoutTestToken)",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "GET /api/floors",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "POST /api/floors",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "PUT /api/floors/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "GET /api/tables",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "POST /api/tables",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "PUT /api/tables/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "GET /api/table-categories",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "PUT /api/tables/:id/categories",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "GET /api/tables/:id/categories",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 7
+    },
+    {
+      "name": "DELETE /api/tables/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "DELETE /api/floors/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "GET /api/staff",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "POST /api/staff (Waiter)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 216
+    },
+    {
+      "name": "PUT /api/staff/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 5
+    },
+    {
+      "name": "POST /api/staff/:id/reset-pin",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 237
+    },
+    {
+      "name": "GET /api/waiter-tables",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 5
+    },
+    {
+      "name": "POST /api/waiter-tables/assign",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "POST /api/waiter-tables/unassign",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "POST /api/waiter-tables/clear",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 5
+    },
+    {
+      "name": "DELETE /api/staff/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 5
+    },
+    {
+      "name": "GET /api/categories",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 4
+    },
+    {
+      "name": "POST /api/categories",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 3
+    },
+    {
+      "name": "PUT /api/categories/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "GET /api/menu (Filter, Search, Sort, Pagination)",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "POST /api/menu",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "PUT /api/menu/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 7
+    },
+    {
+      "name": "PATCH /api/menu/:id",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "DELETE /api/menu/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 7
+    },
+    {
+      "name": "DELETE /api/categories/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "GET /api/customer/profile",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 6
+    },
+    {
+      "name": "GET /api/customer/table/:qr_code_key",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 7
+    },
+    {
+      "name": "GET /api/customer/table/:qr_code_key/menu",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 4
+    },
+    {
+      "name": "POST /api/customer/order",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 13
+    },
+    {
+      "name": "GET /api/customer/bill/:id (X-Table-Token)",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 18
+    },
+    {
+      "name": "POST /api/customer/call-waiter",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "POST /api/customer/request-bill",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 27
+    },
+    {
+      "name": "GET /api/kitchen/orders",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 17
+    },
+    {
+      "name": "POST /api/kitchen/prepare/:order_item_id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 18
+    },
+    {
+      "name": "POST /api/kitchen/complete/:order_item_id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "GET /api/waiter/dashboard",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "GET /api/waiter/tables/:table_id/bill",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "POST /api/waiter/order",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "POST /api/waiter/request-bill/:table_id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "POST /api/waiter/serve/:order_item_id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 20
+    },
+    {
+      "name": "POST /api/waiter/acknowledge/:notification_id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 13
+    },
+    {
+      "name": "GET /api/admin/network-info",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 61
+    },
+    {
+      "name": "GET /api/admin/dashboard",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 8
+    },
+    {
+      "name": "GET /api/admin/notifications",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 14
+    },
+    {
+      "name": "POST /api/admin/notifications/acknowledge/:id",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "GET /api/admin/orders",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "GET /api/admin/bills",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "GET /api/admin/bills/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 15
+    },
+    {
+      "name": "POST /api/admin/bills/:id/close",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 15
+    },
+    {
+      "name": "GET /api/admin/revenue-analytics",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 18
+    },
+    {
+      "name": "GET /api/admin/revenue-analytics/export",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 33
+    },
+    {
+      "name": "GET /api/sqlite/status",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 12
+    },
+    {
+      "name": "POST /api/sqlite/notes",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 12
+    },
+    {
+      "name": "GET /api/sqlite/notes",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 14
+    },
+    {
+      "name": "GET /api/sqlite/notes/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "PUT /api/sqlite/notes/:id",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 15
+    },
+    {
+      "name": "DELETE /api/sqlite/notes/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "POST /api/sqlite/orders",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 18
+    },
+    {
+      "name": "GET /api/sqlite/orders",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 36
+    },
+    {
+      "name": "GET /api/sqlite/orders/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 13
+    },
+    {
+      "name": "PATCH /api/sqlite/orders/:id/status",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 30
+    },
+    {
+      "name": "DELETE /api/sqlite/orders/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 13
+    },
+    {
+      "name": "POST /api/files/menu-image (Multer PNG)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 75
+    },
+    {
+      "name": "POST /api/files/documents (Multer TXT)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 32
+    },
+    {
+      "name": "POST /api/files/documents/create",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 24
+    },
+    {
+      "name": "PUT /api/files/documents/:filename",
+      "method": "PUT",
+      "code": 200,
+      "responseTimeMs": 17
+    },
+    {
+      "name": "GET /api/files",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 24
+    },
+    {
+      "name": "GET /api/files/:category/:filename",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 31
+    },
+    {
+      "name": "POST /api/files/buffer-inspect",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 17
+    },
+    {
+      "name": "DELETE /api/files/images/:filename",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 12
+    },
+    {
+      "name": "DELETE /api/files/documents/:filename (uploaded)",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "DELETE /api/files/documents/:filename (created)",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 10
+    },
+    {
+      "name": "GET /api/streams/orders/export",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 12
+    },
+    {
+      "name": "POST /api/streams/orders/import",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 33
+    },
+    {
+      "name": "POST /api/streams/orders/transform",
+      "method": "POST",
+      "code": 200,
+      "responseTimeMs": 15
+    },
+    {
+      "name": "GET /api/mongo/status",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "POST /api/mongo/feedback",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 129
+    },
+    {
+      "name": "GET /api/mongo/feedback",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 102
+    },
+    {
+      "name": "GET /api/mongo/feedback/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 30
+    },
+    {
+      "name": "PATCH /api/mongo/feedback/:id",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 33
+    },
+    {
+      "name": "DELETE /api/mongo/feedback/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 16
+    },
+    {
+      "name": "POST /api/mongo/activity-logs",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 33
+    },
+    {
+      "name": "GET /api/mongo/activity-logs",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 24
+    },
+    {
+      "name": "DELETE /api/mongo/activity-logs/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 15
+    },
+    {
+      "name": "POST /api/mongo/notifications",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 23
+    },
+    {
+      "name": "GET /api/mongo/notifications",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 21
+    },
+    {
+      "name": "PATCH /api/mongo/notifications/:id",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 18
+    },
+    {
+      "name": "DELETE /api/mongo/notifications/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 12
+    },
+    {
+      "name": "POST /api/mongo/audit-events",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 26
+    },
+    {
+      "name": "GET /api/mongo/audit-events",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 35
+    },
+    {
+      "name": "GET /api/mongo/audit-events/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 33
+    },
+    {
+      "name": "DELETE /api/mongo/audit-events/:id",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 16
+    },
+    {
+      "name": "GET /api/mongo/native/status",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 9
+    },
+    {
+      "name": "POST /api/mongo/native/events (insertOne)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 53
+    },
+    {
+      "name": "POST /api/mongo/native/events (insertMany)",
+      "method": "POST",
+      "code": 201,
+      "responseTimeMs": 35
+    },
+    {
+      "name": "GET /api/mongo/native/events",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 58
+    },
+    {
+      "name": "GET /api/mongo/native/events/:id",
+      "method": "GET",
+      "code": 200,
+      "responseTimeMs": 14
+    },
+    {
+      "name": "PATCH /api/mongo/native/events/:id (updateOne)",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 41
+    },
+    {
+      "name": "PATCH /api/mongo/native/events (updateMany)",
+      "method": "PATCH",
+      "code": 200,
+      "responseTimeMs": 24
+    },
+    {
+      "name": "DELETE /api/mongo/native/events/:id (deleteOne)",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 11
+    },
+    {
+      "name": "DELETE /api/mongo/native/events (deleteMany)",
+      "method": "DELETE",
+      "code": 200,
+      "responseTimeMs": 13
+    }
+  ]
+}

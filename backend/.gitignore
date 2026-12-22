@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/images/*
+uploads/documents/*
+!uploads/images/.gitkeep
+!uploads/documents/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+*.log
+coverage/
