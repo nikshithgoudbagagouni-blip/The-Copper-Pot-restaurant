@@ -42,7 +42,7 @@ async function startServer() {
 
     const app = createApp();
     httpServer = app.listen(config.port, () => {
-      console.log(`[STARTUP] Five Guyz – Mandi & Family Restaurant Express Server listening on port ${config.port}`);
+      console.log(`[STARTUP] The Copper Pot Restaurant Express Server listening on port ${config.port}`);
     });
     return httpServer;
   } catch (err) {

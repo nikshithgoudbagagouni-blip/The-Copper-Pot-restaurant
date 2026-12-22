@@ -13,7 +13,7 @@ async function exportOrdersCsvStream(req, res) {
   try {
     if (source === 'sqlite') {
       const orders = sqliteDemoService.listJoinedOrders();
-      const filename = `five-guyz-sqlite-orders-${Date.now()}.csv`;
+      const filename = `the-copper-pot-sqlite-orders-${Date.now()}.csv`;
       res.setHeader('Content-Type', 'text/csv; charset=utf-8');
       res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
       const columns = [

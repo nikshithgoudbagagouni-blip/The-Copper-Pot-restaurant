@@ -39,7 +39,7 @@ function loadImage(src) {
   });
 }
 
-// Render a crisp, print-ready PNG card (640x860) containing the official Five Guyz logo & real QR image
+// Render a crisp, print-ready PNG card (640x860) containing the official restaurant logo & real QR image
 export async function downloadTableQrPng(table, floorName, qrUrl) {
   const qrDataUrl = await generateQrDataUrl(qrUrl, 460);
 
@@ -69,7 +69,7 @@ export async function downloadTableQrPng(table, floorName, qrUrl) {
   ctx.lineTo(canvas.width - 20, 172);
   ctx.stroke();
 
-  // Official extracted Five Guyz logo inside banner
+  // Official restaurant logo inside banner
   try {
     const logoImg = await loadImage('/five-guyz-logo.png');
     const maxW = 420;
@@ -82,10 +82,10 @@ export async function downloadTableQrPng(table, floorName, qrUrl) {
     ctx.fillStyle = '#FFFFFF';
     ctx.textAlign = 'center';
     ctx.font = 'bold 34px Georgia, serif';
-    ctx.fillText('FIVE GUYZ', canvas.width / 2, 92);
+    ctx.fillText('THE COPPER POT', canvas.width / 2, 92);
     ctx.fillStyle = '#D4AF37';
     ctx.font = '600 15px sans-serif';
-    ctx.fillText('MANDI & FAMILY RESTAURANT', canvas.width / 2, 124);
+    ctx.fillText('RESTAURANT', canvas.width / 2, 124);
   }
 
   // Table & Floor identification (no internal DB IDs)
@@ -116,7 +116,7 @@ export async function downloadTableQrPng(table, floorName, qrUrl) {
   const safeKey = String(table.qr_code_key || 'qr').replace(/[^a-zA-Z0-9_-]/g, '');
   const link = document.createElement('a');
   link.href = pngUrl;
-  link.download = `five-guyz-table-${safeNum}-${safeKey}.png`;
+  link.download = `the-copper-pot-table-${safeNum}-${safeKey}.png`;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
@@ -141,7 +141,7 @@ export async function printTableQrCard(table, floorName, qrUrl) {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>QR Code — ${safeTableName} | Five Guyz – Mandi &amp; Family Restaurant</title>
+  <title>QR Code — ${safeTableName} | The Copper Pot Restaurant</title>
   <style>
     @page { size: auto; margin: 12mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -226,7 +226,7 @@ export async function printTableQrCard(table, floorName, qrUrl) {
 </head>
 <body>
   <div class="tent-card">
-    <img class="brand-logo" src="${logoBadgeUrl}" alt="Five Guyz – Mandi &amp; Family Restaurant" />
+    <img class="brand-logo" src="${logoBadgeUrl}" alt="The Copper Pot Restaurant" />
     <div class="divider"></div>
     <div class="table-name">${safeTableName}</div>
     <div class="floor-meta">${safeFloor} &bull; Table #${safeTableNum}</div>

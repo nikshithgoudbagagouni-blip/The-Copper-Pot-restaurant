@@ -30,7 +30,7 @@ function req(name, method, urlPath, { tokenVar = null, header = [], body = undef
 
 const collection = {
   info: {
-    name: 'Smart Restaurant Management System (Five Guyz) - Complete Backend API',
+    name: 'Smart Restaurant Management System (The Copper Pot Restaurant) - Complete Backend API',
     description: 'Comprehensive Postman collection covering all 108 backend endpoints across Health, Auth & JWT RBAC, Floors, Tables, Staff, Menu, Customer QR, Waiter, Kitchen, Admin Analytics, SQLite, File Handling & Buffers, Streams, Mongoose, and Native MongoClient.',
     schema: 'https://schema.getpostman.com/json/collection/v2.1.0/collection.json'
   },
@@ -375,7 +375,7 @@ const collection = {
         req('GET /api/files/:category/:filename', 'GET', '/api/files/documents/newman-checklist.txt', { tokenVar: 'adminToken', tests: ['pm.test("Status 200", () => pm.response.to.have.status(200));'] }),
         req('POST /api/files/buffer-inspect', 'POST', '/api/files/buffer-inspect', {
           tokenVar: 'adminToken',
-          body: { text: 'Five Guyz Mandi & Family Restaurant' },
+          body: { text: 'The Copper Pot Restaurant' },
           tests: ['pm.test("Status 200", () => pm.response.to.have.status(200));']
         }),
         req('DELETE /api/files/images/:filename', 'DELETE', '/api/files/images/{{uploadedImageName}}', { tokenVar: 'adminToken', tests: ['pm.test("Status 200", () => pm.response.to.have.status(200));'] }),

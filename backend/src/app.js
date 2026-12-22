@@ -44,7 +44,7 @@ function createApp() {
     return res.status(mysqlConnected ? 200 : 503).json({
       status: mysqlConnected ? 'online' : 'degraded',
       timestamp: new Date(),
-      restaurant: 'Five Guyz – Mandi & Family Restaurant',
+      restaurant: 'The Copper Pot Restaurant',
       database: {
         ...db.getDbStatus(),
         connected: mysqlConnected

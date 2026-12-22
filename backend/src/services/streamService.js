@@ -47,7 +47,7 @@ async function streamRevenueCsvToResponse(config, res) {
 
 async function streamOrdersCsvToResponse({ startEpoch = null, endExclusiveEpoch = null, limit = 5000 } = {}, res) {
   const rows = await db.getOrderExportRows({ startEpoch, endExclusiveEpoch, limit });
-  const filename = `five-guyz-orders-export-${Date.now()}.csv`;
+  const filename = `the-copper-pot-orders-export-${Date.now()}.csv`;
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
   res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
 

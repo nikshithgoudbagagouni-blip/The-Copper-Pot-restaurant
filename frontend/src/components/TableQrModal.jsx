@@ -84,7 +84,7 @@ const TableQrModal = ({ table, floorName, qrBaseUrl, onClose, onNotify }) => {
           <div style={{ textAlign: 'left' }}>
             <img
               src="/five-guyz-logo.png"
-              alt="Five Guyz – Mandi & Family Restaurant"
+              alt="The Copper Pot Restaurant"
               style={{ height: '32px', width: 'auto', maxWidth: '175px', objectFit: 'contain', display: 'block', marginBottom: '6px' }}
             />
             <span style={{ fontSize: '0.68rem', color: 'var(--color-primary)', letterSpacing: '1.4px', textTransform: 'uppercase', fontWeight: 'bold', display: 'block' }}>

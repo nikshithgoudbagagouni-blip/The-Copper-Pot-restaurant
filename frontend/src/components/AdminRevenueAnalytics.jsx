@@ -234,7 +234,7 @@ const AdminRevenueAnalytics = ({ token, onNotify, onAuthFailure }) => {
       const blob = await res.blob();
       const disposition = res.headers.get('Content-Disposition') || '';
       const match = disposition.match(/filename="([^"]+)"/);
-      const filename = match ? match[1] : `five-guyz-revenue-${period}.csv`;
+      const filename = match ? match[1] : `the-copper-pot-revenue-${period}.csv`;
 
       const url = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -307,7 +307,7 @@ const AdminRevenueAnalytics = ({ token, onNotify, onAuthFailure }) => {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '12px' }}>
         <div>
           <h3 className="font-luxury" style={{ color: 'var(--color-primary-light)', fontSize: '1.35rem', margin: 0 }}>
-            Five Guyz – Revenue Analytics &amp; Financial Reports
+            The Copper Pot – Revenue Analytics &amp; Financial Reports
           </h3>
           <p style={{ fontSize: '0.82rem', color: 'var(--color-text-secondary)', marginTop: '4px' }}>
             {report ? (

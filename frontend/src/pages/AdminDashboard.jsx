@@ -706,7 +706,7 @@ const AdminDashboard = () => {
             <div style={{ minWidth: 0 }}>
               <img
                 src="/five-guyz-logo.png"
-                alt="Five Guyz – Mandi & Family Restaurant"
+                alt="The Copper Pot Restaurant"
                 style={{ width: '100%', maxWidth: '188px', height: 'auto', objectFit: 'contain', display: 'block' }}
               />
               <span style={{ fontSize: '0.65rem', color: 'var(--color-primary-light)', letterSpacing: '1.4px', textTransform: 'uppercase', display: 'block', marginTop: '6px' }}>Admin Console</span>
@@ -2162,11 +2162,11 @@ const AdminDashboard = () => {
             <div style={{ textAlign: 'center', borderBottom: '2px dashed #000', paddingBottom: '14px', marginBottom: '16px' }}>
               <img
                 src="/five-guyz-logo-badge.png"
-                alt="Five Guyz – Mandi & Family Restaurant"
+                alt="The Copper Pot Restaurant"
                 style={{ width: '230px', maxWidth: '100%', height: 'auto', borderRadius: '8px', display: 'block', margin: '0 auto 8px auto' }}
               />
               <span style={{ fontSize: '0.74rem', display: 'block', letterSpacing: '1px', textTransform: 'uppercase', fontWeight: 'bold', color: '#111' }}>
-                Five Guyz – Mandi &amp; Family Restaurant
+                The Copper Pot Restaurant
               </span>
               <span style={{ fontSize: '0.68rem', display: 'block', color: '#4b4b4b', marginTop: '2px' }}>
                 Dine-In Tax Invoice (5% GST: CGST 2.5% + SGST 2.5%)
@@ -2248,7 +2248,7 @@ const AdminDashboard = () => {
 
             {/* Footer note */}
             <div style={{ textAlign: 'center', fontSize: '0.75rem', marginBottom: '24px' }}>
-              <p>Thank you for dining at Five Guyz – Mandi &amp; Family Restaurant!</p>
+              <p>Thank you for dining at The Copper Pot Restaurant!</p>
               <p style={{ fontWeight: 'bold' }}>Visit Again &bull; Includes 5% GST (2.5% CGST + 2.5% SGST)</p>
             </div>
 

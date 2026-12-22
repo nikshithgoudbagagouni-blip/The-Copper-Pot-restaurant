@@ -392,11 +392,11 @@ const CustomerMenu = () => {
         <div style={{ textAlign: 'center' }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ width: '210px', maxWidth: '80vw', height: 'auto', margin: '0 auto 18px auto', display: 'block' }}
           />
           <div className="loading-spinner" style={{ width: '40px', height: '40px', margin: '0 auto 14px auto' }}></div>
-          <p style={{ color: 'var(--color-primary-light)', fontSize: '0.92rem' }}>Setting your table at Five Guyz – Mandi &amp; Family Restaurant...</p>
+          <p style={{ color: 'var(--color-primary-light)', fontSize: '0.92rem' }}>Setting your table at The Copper Pot Restaurant...</p>
         </div>
       </div>
     );
@@ -409,7 +409,7 @@ const CustomerMenu = () => {
         <div className="glass-card animate-fade-in" style={{ width: '100%', maxWidth: '420px', textAlign: 'center', border: '1px solid rgba(212, 175, 55, 0.35)' }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ width: '190px', maxWidth: '75%', height: 'auto', margin: '0 auto 18px auto', display: 'block' }}
           />
           <AlertCircle size={44} style={{ color: 'var(--color-danger)', margin: '0 auto 14px auto' }} />
@@ -459,7 +459,7 @@ const CustomerMenu = () => {
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ height: '42px', width: 'auto', maxWidth: '185px', objectFit: 'contain', display: 'block' }}
           />
         </div>
@@ -551,7 +551,7 @@ const CustomerMenu = () => {
             const vars = getDishVariants(item).filter(v => v.is_available !== false);
             const startPrice = getStartingPrice(item);
             const hasMulti = vars.length > 1;
-            const catName = categories.find(c => c.id === item.category_id)?.name || 'Five Guyz';
+            const catName = categories.find(c => c.id === item.category_id)?.name || 'The Copper Pot';
             return (
               <div 
                 key={item.id}
@@ -1468,7 +1468,7 @@ const CustomerMenu = () => {
           <div className="glass-card animate-fade-in" style={{ width: '100%', maxWidth: '400px', border: '1px solid var(--color-primary)', padding: '32px 24px' }}>
             <img
               src="/five-guyz-logo.png"
-              alt="Five Guyz – Mandi & Family Restaurant"
+              alt="The Copper Pot Restaurant"
               style={{ width: '175px', maxWidth: '75%', height: 'auto', margin: '0 auto 16px auto', display: 'block' }}
             />
             <div style={{

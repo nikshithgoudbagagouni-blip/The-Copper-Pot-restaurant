@@ -1,5 +1,5 @@
 // ------------------------------------------------------------------
-// Five Guyz – Mandi & Family Restaurant - Revenue Analytics Engine (Asia/Kolkata IST)
+// The Copper Pot Restaurant - Revenue Analytics Engine (Asia/Kolkata IST)
 // Handles strict date validation, period boundary resolution, trend series,
 // and streaming / non-streaming CSV report generation from MySQL totals.
 // ------------------------------------------------------------------
@@ -466,7 +466,7 @@ async function getRevenueCsvRows(config) {
   ]);
 
   const rows = fillDailySeries(config.startDate, config.endDate, rawDaily);
-  const filename = `five-guyz-revenue-${config.period}-${config.startDate}-to-${config.endDate}.csv`;
+  const filename = `the-copper-pot-revenue-${config.period}-${config.startDate}-to-${config.endDate}.csv`;
   const headers = [
     'Date',
     'Paid Bills',

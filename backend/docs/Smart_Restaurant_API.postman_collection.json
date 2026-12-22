@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "Smart Restaurant Management System (Five Guyz) - Complete Backend API",
+    "name": "Smart Restaurant Management System (The Copper Pot Restaurant) - Complete Backend API",
     "description": "Comprehensive Postman collection covering all 108 backend endpoints across Health, Auth & JWT RBAC, Floors, Tables, Staff, Menu, Customer QR, Waiter, Kitchen, Admin Analytics, SQLite, File Handling & Buffers, Streams, Mongoose, and Native MongoClient.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
@@ -2364,7 +2364,7 @@
             "url": "{{baseUrl}}/api/files/buffer-inspect",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"text\": \"Five Guyz Mandi & Family Restaurant\"\n}"
+              "raw": "{\n  \"text\": \"The Copper Pot Restaurant\"\n}"
             }
           }
         },

@@ -1,4 +1,4 @@
-# Contributing to Smart Restaurant Management System (Five Guys)
+# Contributing to Smart Restaurant Management System (The Copper Pot Restaurant)
 
 Thank you for contributing to the **Smart Restaurant Management System**. To keep `main` stable and make every group member's individual GitHub contributions clearly traceable, all work must follow the branch, security, and Pull Request rules below.
 

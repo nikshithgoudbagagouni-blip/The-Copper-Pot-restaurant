@@ -65,7 +65,7 @@ const Login = () => {
         <div style={{ marginBottom: '24px', paddingBottom: '18px', borderBottom: '1px solid rgba(212, 175, 55, 0.2)' }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ width: '100%', maxWidth: '290px', height: 'auto', objectFit: 'contain', margin: '0 auto', display: 'block' }}
           />
           <p style={{ color: 'var(--color-text-muted)', fontSize: '0.72rem', letterSpacing: '1.8px', textTransform: 'uppercase', marginTop: '8px' }}>

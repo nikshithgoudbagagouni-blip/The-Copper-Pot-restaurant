@@ -1,5 +1,5 @@
 // ------------------------------------------------------------------
-// Five Guyz – Mandi & Family Restaurant - MySQL Primary Data Layer
+// The Copper Pot Restaurant - MySQL Primary Data Layer
 // Preserves all existing relational tables, transactions, and data.
 // Adds customers, token revocation, FK/index hardening, and SQL-level
 // dashboard aggregations.

@@ -129,7 +129,7 @@ const WaiterDashboard = () => {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '10px' }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ height: '38px', width: 'auto', maxWidth: '185px', objectFit: 'contain', display: 'block' }}
           />
           <button onClick={handleLogout} className="btn-secondary" style={{ padding: '8px 12px', border: '1px solid rgba(239,68,68,0.25)', color: 'var(--color-danger)' }} title="Log out">

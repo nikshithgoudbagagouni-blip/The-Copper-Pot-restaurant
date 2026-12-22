@@ -1,6 +1,6 @@
-# Five Guyz Smart Restaurant — Backend
+# The Copper Pot Restaurant — Backend
 
-Express.js REST API powering the Five Guyz Smart Restaurant Management System, enhanced to cover all 10 modules of the **Backend Development Fundamentals** syllabus.
+Express.js REST API powering The Copper Pot Smart Restaurant Management System, enhanced to cover all 10 modules of the **Backend Development Fundamentals** syllabus.
 
 ## Directory Structure
 ```text
@@ -29,4 +29,4 @@ backend/
 - `npm run dev` — Start with Node `--watch` auto-reload
 - `npm test` — Run Jest + Supertest suite
 - `npm run check:db` — Test MySQL connectivity
-- `npm run import:menu` — Idempotently import Five Guyz menu catalog
+- `npm run import:menu` — Idempotently import the menu catalog

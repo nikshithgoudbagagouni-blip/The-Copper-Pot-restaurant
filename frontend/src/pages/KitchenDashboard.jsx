@@ -397,7 +397,7 @@ const KitchenDashboard = () => {
         <div style={{ display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
           <img
             src="/five-guyz-logo.png"
-            alt="Five Guyz – Mandi & Family Restaurant"
+            alt="The Copper Pot Restaurant"
             style={{ height: '48px', width: 'auto', maxWidth: '210px', objectFit: 'contain', display: 'block' }}
           />
           <div style={{ borderLeft: '1px solid rgba(212,175,55,0.25)', paddingLeft: '14px' }}>
