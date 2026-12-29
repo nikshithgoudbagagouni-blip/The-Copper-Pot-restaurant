@@ -1,6 +1,6 @@
 # Contributing to Smart Restaurant Management System (The Copper Pot Restaurant)
 
-Thank you for contributing to the **Smart Restaurant Management System**. To keep `main` stable and make every group member's individual GitHub contributions clearly traceable, all work must follow the branch, security, and Pull Request rules below.
+Thank you for contributing to **The Copper Pot Restaurant** (Smart Restaurant Management System). To keep `main` stable and make every group member's individual GitHub contributions clearly traceable, all work must follow the branch, security, and Pull Request rules below.
 
 ---
 
@@ -13,7 +13,7 @@ Thank you for contributing to the **Smart Restaurant Management System**. To kee
   git config user.email "<your-github-email>"
   ```
   Never commit code using another member's Git author/email or GitHub account.
-- **Do not modify files outside your assigned scope** unless coordinated with the owning member and Member 5 (Testing & Integration).
+- **Do not modify files outside your assigned scope** unless coordinated with the owning member and Member 5 (B. Uday Sai Sriman — Testing & Integration).
 - **Never rewrite shared history:** Do not run `git push --force` on `main` or shared branches, and do not delete or reset other members' commits.
 
 ---
@@ -32,17 +32,17 @@ Thank you for contributing to the **Smart Restaurant Management System**. To kee
 
 ---
 
-## 3. Team Branches & Responsibilities
+## 3. Team Branches & Syllabus Module Allocation
 
-| Member | Role | Assigned Branch |
-|---|---|---|
-| Member 1 | Atlas Configuration | `feature/atlas-config` |
-| Member 2 | Network and DNS | `feature/network-dns` |
-| Member 3 | Mongoose Integration | `feature/mongoose` |
-| Member 4 | Native MongoDB Integration | `feature/native-mongodb` |
-| Member 5 | Testing and Integration | `feature/testing-integration` |
+| Member | Name | Reg. No. | Modules | Assigned Branch |
+|---|---|---|---|---|
+| Member 1 | B. Nikshith Goud | `252U1R8004` | Modules 1 & 2 (Node.js/Express & SQLite) | `feature/node-express-sqlite` |
+| Member 2 | K. Lasya Venika | `252U1R8033` | Modules 3 & 4 (REST APIs & Auth/JWT) | `feature/rest-api-auth` |
+| Member 3 | P. Sai Vidhathri | `252U1R8043` | Modules 5 & 6 (Middleware/RBAC & File Handling) | `feature/middleware-file-handling` |
+| Member 4 | K. Rishitha | `252U1R8040` | Modules 7 & 8 (Streams & MongoDB Integration) | `feature/native-mongodb` |
+| Member 5 | B. Uday Sai Sriman | `252U1R8005` | Modules 9 & 10 (MongoDB CRUD & Testing/Integration) | `feature/testing-integration` |
 
-See [`docs/TEAM_ROLES.md`](docs/TEAM_ROLES.md) for exact file ownership and [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md) for step-by-step Git and Pull Request instructions.
+See [`docs/TEAM_ROLES.md`](docs/TEAM_ROLES.md) for detailed module ownership and [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md) for step-by-step Git and Pull Request procedures.
 
 ---
 
